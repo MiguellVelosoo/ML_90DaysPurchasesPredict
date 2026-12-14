@@ -1,0 +1,12 @@
+# Environment used to develop and run ProjectML_2627.ipynb (Python 3.12).
+# Install with:  pip install -r requirements.txt
+#
+# Keep scikit-learn at 1.9.x: version 1.10 removed the `penalty` argument of LogisticRegression,
+# which the notebook uses, so the notebook stops with an error there.
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+notebook==7.6.3
+ipykernel==7.4.0
